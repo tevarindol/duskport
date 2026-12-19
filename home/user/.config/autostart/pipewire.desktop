@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Pipewire
+Comment=Pipewire
+Exec=pipewire
+Terminal=false
+Type=Application
+
